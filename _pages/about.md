@@ -81,6 +81,7 @@ Qian Xu, Hang Xiong, **Anpeng Wang\***, et al. ( \* corresponding author )
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
 
 # 🎖 Honors and Awards
+- *2026.10* Top Reviewer of NeurIPS 2026
 - *2026.03* Shandong University Outstanding Graduate
 - *2026.01* Shandong University OpenAtom Open Source Pioneer Scholarship
 - *2024.09* Shandong University Outstanding Student Scholarship
@@ -94,8 +95,10 @@ Qian Xu, Hang Xiong, **Anpeng Wang\***, et al. ( \* corresponding author )
 - *2022.09 - 2026.07*, Undergraduate, School of Control Science and Engineering, Shandong University, Jinan, China. Advisor: [Prof. Runmin Cong](https://rmcong.github.io/)
 
 # 💻 Professional Services
-- *2026*, Reviewer for IEEE International Conference on Multimedia and Expo (ICME'26)
-- *2025*, Reviewer for Association for the Advancement of Artificial Intelligence (AAAI'26)
+### Reviewer | PC Member
+- Conference on Neural Information Processing Systems (NeurIPS) 2026
+- Association for the Advancement of Artificial Intelligence (AAAI) 2026-2027
+- IEEE International Conference on Multimedia and Expo (ICME) 2026
 
 <!-- # 💬 Invited Talks
 - *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
