@@ -30,6 +30,7 @@ Feel free to contact me at [rawwap@mail.sdu.edu.cn](mailto:rawwap@mail.sdu.edu.c
 
 
 # 🔥 News
+- *2026.12*: Attend NeurIPS 2026 in Sydney.
 - *2026.03*: &nbsp;🎉🎉🎉 A paper has been accepted by IEEE ICME 2026!
 - *2026.02*: &nbsp;🎉🎉🎉 A cooperative paper has been accepted by CVPR 2026!
 - *2026.01*: Attend AAAI 2026 in Singapore and give an oral presentation.
